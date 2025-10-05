@@ -1,0 +1,257 @@
+
+.enust h3 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 10px;
+  margin-top: 40px; 
+}
+.enust p {
+  text-align: center;
+  font-style: italic;
+  font-size: 12px;
+  margin-top: 5px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fotografim {
+  text-align: center;  
+  margin-top: 10px;
+}
+.fotografim img {
+  max-width: 100%;
+  width: 500px;
+  height: auto;
+  border-radius: 10px; 
+
+}
+.menuler a{
+
+  color: brown;        
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;     
+}
+
+.menuler a:hover {
+  color: crimson;           
+  text-decoration: underline; 
+}
+
+.menuler {
+  color: aqua;
+  width: 100%;
+}
+
+.menuler ul {
+  background-color: blanchedalmond;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;    
+  align-items: center;     
+  gap: 50px;
+  height: 50px;           
+}
+
+.menuler li {
+  text-align: center;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+
+.footer {
+ text-align: center;
+ background-color: blanchedalmond;
+ 
+}
+
+.footer p{
+  color: brown;
+  font-size: 18px;
+  cursor: pointer;
+
+}
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: #fdfdfd; 
+  z-index: -1; 
+  top: 0;
+  left: 0;
+}
+
+.tablo {
+  width: 60%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Arial, sans-serif;
+ margin: 220px auto;
+}
+
+.tablo th, .tablo td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.tablo th {
+  background: linear-gradient(90deg, #0099ff, #00ccff);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+
+.footer {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  background-color: blanchedalmond;
+  text-align: center;
+  padding: 0px 0;
+  color: brown;
+  font-size: 18px;
+  z-index: 10; 
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1); 
+}
+.tablo {
+  margin: 200px auto;
+  border-collapse: collapse;
+  width: 60%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.tablo tr:hover {
+  background-color: #f0f8ff;
+  transition: background-color 0.3s ease;
+}
+
+.tablo {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.egitim{
+  color: #09ff00;
+  text-align: center;
+  z-index: 1;
+  margin: 40px auto 100px;
+  padding: 40px 30px;
+  animation: fadeIn 1s ease-in-out;
+ text-shadow: 0 0 10px rgba(0, 191, 255, 0.4);
+}
+
+.egitim h3{
+
+font-size: 32px;
+  color: #007acc;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(0, 191, 255, 0.4);
+
+}
+.Üni,
+.Lise {
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(0, 191, 255, 0.3);
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.egitim p {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.diller {
+
+  width: 70%;
+  max-width: 900px;
+  margin: 100px auto 200px auto; 
+  border-collapse: collapse;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  background-color: rgba(6, 19, 31, 0.6);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 191, 255, 0.4);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  animation: fadeInTable 1s ease-in-out;
+  position: relative; 
+  top: 0; 
+}
+
+
+
+
+.diller th {
+  background: linear-gradient(90deg, #00bfff, #0077ff);
+  color: #fff;
+  font-size: 18px;
+  padding: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(255, 104, 104, 0.3);
+}
+
+
+.diller td {
+  padding: 12px;
+  font-size: 16px;
+  color: #ffffff !important; /* kesin beyaz */
+  border-bottom: 1px solid rgba(255, 65, 65, 0.15);
+}
+
+
+.diller tr:hover {
+  background-color: rgba(0, 191, 255, 0.2);
+  transition: background 0.3s ease;
+}
+
+
+.diller td:nth-child(2) {
+  color: gold !important;
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.6);
+}
+
+
+.diller tr:nth-child(even) {
+  background-color: rgba(219, 108, 108, 0.05);
+}
+
+
+@keyframes fadeInTable {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.diller {
+  animation: fadeInTable 1s ease-in-out;
+}
+
+
+
+
+
